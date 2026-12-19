@@ -1,5 +1,5 @@
 // Chỉ lưu tệp cùng nguồn; không lưu dữ liệu Supabase
-const C = 'linguora-v1'
+const C = 'linguora-v2'
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(['/', '/icon.png', '/home.jpg']))))
 self.addEventListener('fetch', e => {
   const r = e.request
